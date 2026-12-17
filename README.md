@@ -1,6 +1,6 @@
 # PsyCare: mobile app
 
-Mobile app where patients book appointments with doctors, and doctors confirm or cancel them. Built during my internship at Proxym-IT.
+Mobile app where patients book appointments with doctors, and both follow them in one place. Built during my internship at Proxym-IT.
 
 The API is in [PsyCare-backend](https://github.com/RamezSaafi/PsyCare-backend).
 
@@ -11,7 +11,7 @@ The API is in [PsyCare-backend](https://github.com/RamezSaafi/PsyCare-backend).
 - **Follow appointments:** upcoming, confirmed and cancelled
 - **Profile** with a picture
 
-The chat tab is only a placeholder for now.
+Not finished: the chat tab is a placeholder, and the confirm and cancel icons are not connected yet (the API already supports both).
 
 ## Built with
 
